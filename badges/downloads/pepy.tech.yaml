@@ -1,17 +1,17 @@
 package: https://pypi.org/project/holidays
 source: https://pepy.tech/pepy-api
-last_1d_downloads: 548620
-last_1d_downloads_human: 549K
-last_7d_downloads: 6880424
+last_1d_downloads: 545672
+last_1d_downloads_human: 546K
+last_7d_downloads: 6772444
 last_7d_downloads_human: 7M
-last_30d_downloads: 31734311
-last_30d_downloads_human: 32M
+last_30d_downloads: 31022961
+last_30d_downloads_human: 31M
 previous_month_downloads: 31129529
 previous_month_downloads_human: 31M
 previous_month_reporting_period:
   start_date: '2026-10-01'
   end_date: '2026-10-31'
-total_downloads: 759894839
+total_downloads: 760440511
 total_downloads_human: 760M
-updated_at: '2026-11-29T10:07:21.370276+00:00'
-updated_data_date: '2026-11-28'
+updated_at: '2026-11-30T11:24:45.086298+00:00'
+updated_data_date: '2026-11-29'
